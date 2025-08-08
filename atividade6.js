@@ -1,11 +1,12 @@
-const prompt = require ("prompt-sync")()
+const prompt = require("prompt-sync")(); 
 
-let valorJantar = parseFloat(prompt("Digite o valor do jantar:"));
-let taxa = parseFloat(prompt("Digite a taxa do garcom:"));
+let valor_jantar = parseFloat(prompt("Digite o valor do jantar: R$ "));
 
-let calculo = valorJantar  + taxa 
- console.log("o valor final é :" + )
+let taxa_garcom = valor_jantar * 0.10;
 
-
+let total_a_pagar = valor_jantar + taxa_garcom;
 
 
+console.log(`Valor do Jantar: R$ ${valor_jantar.toFixed(2)}`);
+console.log(`Taxa do Garçom: R$ ${taxa_garcom.toFixed(2)}`);
+console.log(`Total a Pagar: R$ ${total_a_pagar.toFixed(2)}`);
